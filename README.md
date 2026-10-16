@@ -1,4 +1,14 @@
+<!-- BEGIN public-repo-header -->
+<div align="center">
+
 # A History of Framing
+
+<a href="https://github.com/blackmath88/paratext-demo"><img alt="Primary language: TypeScript" src="https://img.shields.io/badge/language-TypeScript-526078?style=flat"></a>
+<a href="https://github.com/blackmath88/paratext-demo/tree/main/docs"><img alt="Documentation" src="https://img.shields.io/badge/docs-guide-16796f?style=flat"></a>
+<a href="https://github.com/blackmath88/paratext-demo/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/blackmath88/paratext-demo?style=flat&amp;color=737373"></a>
+
+</div>
+<!-- END public-repo-header -->
 
 A transport-driven editorial animation about how material, computational, and
 linguistic regimes frame text and structured work.
