@@ -6,7 +6,7 @@ The earliest surviving source is [`reference/prototype.html`](reference/prototyp
 
 ## Why I noticed
 
-I work in change management at a university. A lot of that work is watching people hold together what their tools leave apart: this document belongs with that channel, that decision lives in a mail thread. The person becomes the integration layer. When AI chat arrived, I saw the same thing again, this time inside one window. The thread keeps every message in order, and the person keeps the structure in their head. That reading is mine, not something the repository proves.
+I work in change management at a university. A lot of that work is watching people hold together what their tools leave apart: this document belongs with that channel, that decision lives in a mail thread. The person becomes the integration layer. When AI chat arrived, I saw the same thing again, this time inside one window. The thread keeps every message in order, and the person keeps the structure in their head.
 
 The historical frame came from asking whether text had ever been "just text". [The retrospective](docs/retrospective.md) lists what the piece walks through: page, marginalia, print apparatus, editorial composition, hypertext, application views, fragmented tools, then the chat tube. Its argument is that chat works as input and does not have to be the output as well. *Language may become the universal input. It does not have to become the universal interface.*
 
