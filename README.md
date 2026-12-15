@@ -10,6 +10,8 @@
 </div>
 <!-- END public-repo-header -->
 
+[The piece that could not become eight slides](GENESIS.md) · how an animation about framing text came to be.
+
 A transport-driven editorial animation about how material, computational, and
 linguistic regimes frame text and structured work.
 
